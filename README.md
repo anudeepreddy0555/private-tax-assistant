@@ -45,6 +45,8 @@ Use one form per file, except for consolidated brokerage statements. The reader 
 
 ## Architecture and privacy
 
+See the [high-level architecture](ARCHITECTURE.md) for the system diagram, data flow, privacy boundaries and source code map.
+
 ```text
 Mac: SwiftUI → PDFKit / Vision → extracted text and word positions
                                      ↓ JSON via standard input
