@@ -1,0 +1,28 @@
+# Local model weights, Ollama identity keys and runtime data
+.local-ollama/
+.ollama/
+id_ed25519
+*.key
+*.pem
+.env
+.env.*
+*.log
+
+# Private documents and scans
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.csv
+*.xlsx
+*.xls
+
+# Generated builds and local caches
+.build/
+*.app/
+__pycache__/
+*.pyc
+.DS_Store
+/python_app/RefundWindow
+/python_app/reader
